@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated IP Warming - Salesforce Marketing Cloud</title>
+    <link rel="stylesheet" href="ip-warming-styles.css">
+</head>
+<body class="slds-scope">
+    <!-- Lightning App Header -->
+    <div class="slds-app-launcher__header">
+        <div class="slds-app-launcher__header-content">
+            <h1 class="slds-page-header__title">Automated IP Warming</h1>
+            <p class="slds-page-header__meta-text">Guided Success to Autonomous Action</p>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="slds-p-around_medium">
+        <!-- Steel Thread Progress Indicator -->
+        <div class="slds-card slds-m-bottom_medium">
+            <div class="slds-card__body slds-card__body_inner">
+                <div class="steel-thread-progress">
+                    <h2 class="slds-text-heading_medium slds-m-bottom_medium">The Warming Loop - Steel Thread</h2>
+                    <div class="steel-thread-steps">
+                        <div class="steel-thread-step completed" data-step="1" onclick="showStep(1)">
+                            <div class="step-indicator completed">1</div>
+                            <div class="step-label">Infrastructure-Identity<br>Binding</div>
+                        </div>
+                        <div class="steel-thread-connector completed"></div>
+                        <div class="steel-thread-step completed" data-step="2" onclick="showStep(2)">
+                            <div class="step-indicator completed">2</div>
+                            <div class="step-label">Intent-Based<br>Goal Alignment</div>
+                        </div>
+                        <div class="steel-thread-connector active"></div>
+                        <div class="steel-thread-step active" data-step="3" onclick="showStep(3)">
+                            <div class="step-indicator active">3</div>
+                            <div class="step-label">Guided<br>Intervention</div>
+                        </div>
+                        <div class="steel-thread-connector"></div>
+                        <div class="steel-thread-step" data-step="4" onclick="showStep(4)">
+                            <div class="step-indicator">4</div>
+                            <div class="step-label">Real-Time Telemetry<br>Calibration</div>
+                        </div>
+                        <div class="steel-thread-connector"></div>
+                        <div class="steel-thread-step" data-step="5" onclick="showStep(5)">
+                            <div class="step-indicator">5</div>
+                            <div class="step-label">Agentic<br>Intervention</div>
+                        </div>
+                        <div class="steel-thread-connector"></div>
+                        <div class="steel-thread-step" data-step="6" onclick="showStep(6)">
+                            <div class="step-indicator">6</div>
+                            <div class="step-label">Recursive<br>Guardrails</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step Content Area -->
+        <div class="slds-grid slds-gutters">
+            <!-- Left Column: Main Content -->
+            <div class="slds-col slds-size_2-of-3">
+                
+                <!-- Step 1: Infrastructure-Identity Binding -->
+                <div class="step-content active" id="step1">
+                    <div class="slds-card slds-m-bottom_medium">
+                        <div class="slds-card__header">
+                            <h2 class="slds-card__header-title">Step 1: Infrastructure-Identity Binding (The Diagnosis)</h2>
+                            <span class="slds-badge slds-badge_success">Completed</span>
+                        </div>
+                        <div class="slds-card__body slds-card__body_inner">
+                            <div class="slds-text-longform slds-m-bottom_medium">
+                                <p><strong>Trigger:</strong> System detected a shift - New Dedicated IPs provisioned for increased volume.</p>
+                            </div>
+                            
+                            <!-- Trust Profile -->
+                            <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                                <div class="slds-col slds-size_1-of-3">
+                                    <div class="trust-score-card">
+                                        <div class="trust-score-value">78</div>
+                                        <div class="trust-score-label">Trust Score</div>
+                                        <div class="trust-score-status">Warm Domain Heritage</div>
+                                    </div>
+                                </div>
+                                <div class="slds-col slds-size_2-of-3">
+                                    <h3 class="slds-text-heading_small slds-m-bottom_small">Background Check Results</h3>
+                                    <div class="slds-grid slds-gutters">
+                                        <div class="slds-col">
+                                            <div class="trust-indicator">
+                                                <div class="trust-indicator-icon success">✓</div>
+                                                <div class="trust-indicator-label">Hygiene Audit</div>
+                                                <div class="trust-indicator-value">Clean</div>
+                                                <div class="trust-indicator-detail">No PBL listings found</div>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col">
+                                            <div class="trust-indicator">
+                                                <div class="trust-indicator-icon success">✓</div>
+                                                <div class="trust-indicator-label">Domain Heritage</div>
+                                                <div class="trust-indicator-value">Established</div>
+                                                <div class="trust-indicator-detail">5+ years history</div>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col">
+                                            <div class="trust-indicator">
+                                                <div class="trust-indicator-icon success">✓</div>
+                                                <div class="trust-indicator-label">Crypto Verification</div>
+                                                <div class="trust-indicator-value">Verified</div>
+                                                <div class="trust-indicator-detail">DKIM/SPF/DMARC OK</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slds-m-top_small slds-p-around_small" style="background-color: var(--slds-color-success-light); border-radius: 4px;">
+                                        <strong>Outcome:</strong> Baseline Trust Profile established. Safe Band: <strong>40% - 60% of target volume</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Deliverability Metrics Dashboard -->
+                            <div class="deliverability-dashboard slds-m-top_large">
+                                <h3 class="slds-text-heading_medium slds-m-bottom_medium">Email Deliverability Health Dashboard</h3>
+                                <p class="slds-text-body_regular slds-m-bottom_medium" style="color: var(--slds-color-gray-9);">
+                                    Based on <strong>1,000,000 emails sent</strong> - Comprehensive breakdown of delivery outcomes and engagement metrics
+                                </p>
+                                
+                                <!-- Speedometer -->
+                                <div class="speedometer-container slds-m-bottom_large">
+                                    <div class="speedometer-wrapper">
+                                        <canvas id="deliverabilitySpeedometer" width="300" height="200"></canvas>
+                                        <div class="speedometer-value">
+                                            <span class="speedometer-number" id="healthScore">78</span>
+                                            <span class="speedometer-label">Health Score</span>
+                                        </div>
+                                    </div>
+                                    <div class="speedometer-legend">
+                                        <div class="legend-item">
+                                            <span class="legend-color" style="background: var(--slds-color-success);"></span>
+                                            <span>Excellent (80-100)</span>
+                                        </div>
+                                        <div class="legend-item">
+                                            <span class="legend-color" style="background: var(--slds-color-warning);"></span>
+                                            <span>Good (60-79)</span>
+                                        </div>
+                                        <div class="legend-item">
+                                            <span class="legend-color" style="background: var(--slds-color-error);"></span>
+                                            <span>Needs Attention (0-59)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Delivery Overview -->
+                                <div class="delivery-overview slds-m-bottom_medium">
+                                    <div class="metric-card-primary">
+                                        <div class="metric-card-label">Emails Sent</div>
+                                        <div class="metric-card-value">1,000,000</div>
+                                        <div class="metric-card-base">100% (Base)</div>
+                                    </div>
+                                    <div class="metric-card-primary success">
+                                        <div class="metric-card-label">Delivered</div>
+                                        <div class="metric-card-value">940,000</div>
+                                        <div class="metric-card-percentage">94.0%</div>
+                                        <div class="metric-card-trend up">↑ 0.5% vs last period</div>
+                                    </div>
+                                    <div class="metric-card-primary warning">
+                                        <div class="metric-card-label">Not Delivered</div>
+                                        <div class="metric-card-value">60,000</div>
+                                        <div class="metric-card-percentage">6.0%</div>
+                                        <div class="metric-card-trend down">↓ 0.3% vs last period</div>
+                                    </div>
+                                    <div class="metric-card-primary error">
+                                        <div class="metric-card-label">Bounced (Total)</div>
+                                        <div class="metric-card-value">45,000</div>
+                                        <div class="metric-card-percentage">4.5%</div>
+                                        <div class="metric-card-trend down">↓ 0.2% vs last period</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Story Narrative -->
+                                <div class="deliverability-story slds-m-bottom_medium">
+                                    <div class="story-card">
+                                        <h4 class="story-title">Delivery Story</h4>
+                                        <p class="story-content">
+                                            Out of <strong>1,000,000 emails sent</strong>, <strong>940,000 (94.0%)</strong> were successfully delivered to recipient mailboxes. 
+                                            The remaining <strong>60,000 (6.0%)</strong> were not delivered, with <strong>45,000 (4.5%)</strong> resulting in bounces. 
+                                            This represents a <strong>0.5% improvement</strong> in delivery rate compared to the previous period, indicating positive warming progress.
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Bounce Breakdown -->
+                                <div class="bounce-breakdown slds-m-bottom_medium">
+                                    <h4 class="section-title">Bounce Analysis (45,000 total - 4.5% of sent)</h4>
+                                    <div class="slds-grid slds-gutters">
+                                        <div class="slds-col slds-size_1-of-4">
+                                            <div class="bounce-card">
+                                                <div class="bounce-label">Hard Bounces</div>
+                                                <div class="bounce-value">18,000</div>
+                                                <div class="bounce-percentage">1.8% of sent</div>
+                                                <div class="bounce-breakdown-detail">40.0% of bounces</div>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-4">
+                                            <div class="bounce-card">
+                                                <div class="bounce-label">Soft Bounces</div>
+                                                <div class="bounce-value">15,750</div>
+                                                <div class="bounce-percentage">1.58% of sent</div>
+                                                <div class="bounce-breakdown-detail">35.0% of bounces</div>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-4">
+                                            <div class="bounce-card">
+                                                <div class="bounce-label">Technical Bounces</div>
+                                                <div class="bounce-value">7,200</div>
+                                                <div class="bounce-percentage">0.72% of sent</div>
+                                                <div class="bounce-breakdown-detail">16.0% of bounces</div>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-4">
+                                            <div class="bounce-card">
+                                                <div class="bounce-label">Blocked</div>
+                                                <div class="bounce-value">4,050</div>
+                                                <div class="bounce-percentage">0.41% of sent</div>
+                                                <div class="bounce-breakdown-detail">9.0% of bounces</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bounce-narrative slds-m-top_small">
+                                        <p class="story-content">
+                                            Hard bounces (1.8%) indicate invalid or non-existent email addresses and should be removed from your list. 
+                                            Soft bounces (1.58%) are typically temporary issues like full mailboxes. 
+                                            Technical bounces (0.72%) relate to server configuration, while blocks (0.41%) suggest reputation concerns that need attention.
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Engagement & Disengagement -->
+                                <div class="engagement-section slds-grid slds-gutters slds-m-bottom_medium">
+                                    <div class="slds-col slds-size_1-of-2">
+                                        <h4 class="section-title">Engagement (of 940,000 delivered)</h4>
+                                        <div class="engagement-grid">
+                                            <div class="engagement-card success">
+                                                <div class="engagement-label">Opened</div>
+                                                <div class="engagement-value">235,000</div>
+                                                <div class="engagement-percentage">25.0% of delivered</div>
+                                            </div>
+                                            <div class="engagement-card success">
+                                                <div class="engagement-label">Clicked</div>
+                                                <div class="engagement-value">47,000</div>
+                                                <div class="engagement-percentage">5.0% of delivered</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-2">
+                                        <h4 class="section-title">Disengagement & Complaints (of 940,000 delivered)</h4>
+                                        <div class="engagement-grid">
+                                            <div class="engagement-card warning">
+                                                <div class="engagement-label">Unsubscribed</div>
+                                                <div class="engagement-value">9,400</div>
+                                                <div class="engagement-percentage">1.0% of delivered</div>
+                                            </div>
+                                            <div class="engagement-card error">
+                                                <div class="engagement-label">Reported as Spam</div>
+                                                <div class="engagement-value">4,700</div>
+                                                <div class="engagement-percentage">0.5% of delivered</div>
+                                            </div>
+                                            <div class="engagement-card error">
+                                                <div class="engagement-label">Reported as Abuse</div>
+                                                <div class="engagement-value">940</div>
+                                                <div class="engagement-percentage">0.1% of delivered</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Performance Summary -->
+                                <div class="performance-summary slds-m-bottom_medium">
+                                    <div class="summary-card">
+                                        <h4 class="story-title">Overall Performance Summary</h4>
+                                        <div class="summary-content">
+                                            <p class="story-content">
+                                                Your email program shows <strong>strong deliverability</strong> with 94.0% of emails reaching inboxes. 
+                                                Engagement is healthy with 25.0% open rate and 5.0% click rate. 
+                                                However, the 4.5% bounce rate and 0.6% complaint rate (spam + abuse) indicate areas for improvement. 
+                                                Focus on list hygiene to reduce hard bounces (1.8%) and review content to minimize spam complaints (0.5%).
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Campaign Performance -->
+                                <div class="campaign-performance">
+                                    <h4 class="section-title">Campaign Performance Breakdown</h4>
+                                    <div class="campaign-table-container">
+                                        <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                                            <thead>
+                                                <tr>
+                                                    <th>Campaign</th>
+                                                    <th>Sent</th>
+                                                    <th>Delivered</th>
+                                                    <th>Bounced</th>
+                                                    <th>Opened</th>
+                                                    <th>Clicked</th>
+                                                    <th>Complaints</th>
+                                                    <th>Health Score</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>Welcome Series</td>
+                                                    <td>250,000</td>
+                                                    <td>238,000 (95.2%)</td>
+                                                    <td>8,500 (3.4%)</td>
+                                                    <td>61,880 (26.0%)</td>
+                                                    <td>12,376 (5.2%)</td>
+                                                    <td>1,190 (0.5%)</td>
+                                                    <td><span class="slds-badge slds-badge_success">85</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Product Launch</td>
+                                                    <td>400,000</td>
+                                                    <td>376,000 (94.0%)</td>
+                                                    <td>18,000 (4.5%)</td>
+                                                    <td>94,000 (25.0%)</td>
+                                                    <td>18,800 (5.0%)</td>
+                                                    <td>1,880 (0.5%)</td>
+                                                    <td><span class="slds-badge slds-badge_success">82</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Newsletter</td>
+                                                    <td>200,000</td>
+                                                    <td>188,000 (94.0%)</td>
+                                                    <td>9,000 (4.5%)</td>
+                                                    <td>47,000 (25.0%)</td>
+                                                    <td>9,400 (5.0%)</td>
+                                                    <td>940 (0.5%)</td>
+                                                    <td><span class="slds-badge slds-badge_success">82</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Promotional</td>
+                                                    <td>150,000</td>
+                                                    <td>138,000 (92.0%)</td>
+                                                    <td>9,500 (6.3%)</td>
+                                                    <td>32,200 (23.3%)</td>
+                                                    <td>6,900 (5.0%)</td>
+                                                    <td>690 (0.5%)</td>
+                                                    <td><span class="slds-badge slds-badge_warning">75</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Intent-Based Goal Alignment -->
+                <div class="step-content" id="step2">
+                    <div class="slds-card slds-m-bottom_medium">
+                        <div class="slds-card__header">
+                            <h2 class="slds-card__header-title">Step 2: Intent-Based Goal Alignment</h2>
+                            <span class="slds-badge slds-badge_success">Completed</span>
+                        </div>
+                        <div class="slds-card__body slds-card__body_inner">
+                            <div class="slds-text-longform slds-m-bottom_medium">
+                                <p><strong>User Input:</strong> Strategic volume target configured for migration from 3P provider.</p>
+                            </div>
+                            
+                            <!-- Goal Configuration Summary -->
+                            <div class="goal-summary-grid slds-m-bottom_medium">
+                                <div class="goal-summary-item">
+                                    <div class="goal-summary-label">Send Purpose</div>
+                                    <div class="goal-summary-value">Mixed (Promotional + Transactional)</div>
+                                </div>
+                                <div class="goal-summary-item">
+                                    <div class="goal-summary-label">Volume Target</div>
+                                    <div class="goal-summary-value">100% of target (Day 28)</div>
+                                </div>
+                                <div class="goal-summary-item">
+                                    <div class="goal-summary-label">Current Progress</div>
+                                    <div class="goal-summary-value">43% of target volume</div>
+                                </div>
+                                <div class="goal-summary-item">
+                                    <div class="goal-summary-label">Ramp-Up Rate</div>
+                                    <div class="goal-summary-value">+3.5% daily increase</div>
+                                </div>
+                            </div>
+
+                            <!-- Warming Roadmap -->
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">Warming Roadmap - Day-wise Breakdown</h3>
+                            <div class="roadmap-summary-info slds-m-bottom_small">
+                                <div class="roadmap-info-item">
+                                    <span class="info-label">Overall Goal:</span>
+                                    <span class="info-value">1M emails (100% of target over 30 days)</span>
+                                </div>
+                                <div class="roadmap-info-item">
+                                    <span class="info-label">Current Progress:</span>
+                                    <span class="info-value">43% of target (Day 12 of 30)</span>
+                                </div>
+                            </div>
+                            <div class="roadmap-chart-container">
+                                <canvas id="warmingRoadmapChart"></canvas>
+                            </div>
+                            <div class="roadmap-legend">
+                                <div class="roadmap-legend-item">
+                                    <span class="roadmap-legend-color" style="background: #0176d3;"></span>
+                                    <span>Projected Volume</span>
+                                </div>
+                                <div class="roadmap-legend-item">
+                                    <span class="roadmap-legend-color" style="background: #2e844a;"></span>
+                                    <span>Actual Volume</span>
+                                </div>
+                                <div class="roadmap-legend-item">
+                                    <span class="roadmap-legend-color" style="background: #fe9339;"></span>
+                                    <span>Safe Band</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Day-wise ISP Feedback Reasons -->
+                            <div class="isp-feedback-timeline slds-m-top_medium">
+                                <h4 class="section-title">ISP Feedback & Volume Adjustments</h4>
+                                <div class="timeline-container" id="ispFeedbackTimeline">
+                                    <!-- Timeline items will be populated by JavaScript -->
+                                </div>
+                            </div>
+                            
+                            <div class="slds-m-top_medium slds-p-around_small" style="background-color: var(--slds-color-info-light); border-radius: 4px;">
+                                <strong>Outcome:</strong> Dynamic Ramp-Up Roadmap generated. Reputation Math calculated to balance speed with ISP trust physics.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Guided Intervention -->
+                <div class="step-content" id="step3">
+                    <div class="slds-card slds-m-bottom_medium">
+                        <div class="slds-card__header">
+                            <h2 class="slds-card__header-title">Step 3: Guided Intervention</h2>
+                            <span class="slds-badge slds-badge_warning">Active</span>
+                        </div>
+                        <div class="slds-card__body slds-card__body_inner">
+                            <div class="slds-text-longform slds-m-bottom_medium">
+                                <p><strong>Action:</strong> User attempted a send that exceeds the current infrastructure's trust band.</p>
+                            </div>
+                            
+                            <!-- Infrastructure Details -->
+                            <div class="infrastructure-details slds-m-bottom_medium">
+                                <h3 class="slds-text-heading_small slds-m-bottom_small">Infrastructure Information</h3>
+                                <div class="slds-grid slds-gutters">
+                                    <div class="slds-col slds-size_1-of-3">
+                                        <div class="info-card">
+                                            <div class="info-card-label">Dedicated IP Addresses</div>
+                                            <div class="info-card-value">3 IPs</div>
+                                            <div class="info-card-detail">
+                                                <div>192.168.1.101</div>
+                                                <div>192.168.1.102</div>
+                                                <div>192.168.1.103</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-3">
+                                        <div class="info-card">
+                                            <div class="info-card-label">Target Volume</div>
+                                            <div class="info-card-value">1,000,000</div>
+                                            <div class="info-card-detail">Over 30 days (33,333/day average)</div>
+                                        </div>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-3">
+                                        <div class="info-card warning">
+                                            <div class="info-card-label">Planned Volume</div>
+                                            <div class="info-card-value">65,000</div>
+                                            <div class="info-card-detail">For next 24 hours</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Issue Detection -->
+                            <div class="issue-detection slds-m-bottom_medium">
+                                <div class="slds-alert slds-alert_warning">
+                                    <h3 class="alert-title">Volume Exceedance Detected</h3>
+                                    <p class="alert-message">
+                                        Your planned volume of <strong>65,000 emails</strong> exceeds the current safe band of <strong>40,000 - 60,000 emails/day</strong> 
+                                        (40% - 60% of target volume). This represents an excess of <strong>5,000 emails (8.3% over safe band)</strong>.
+                                    </p>
+                                    <p class="alert-message">
+                                        <strong>ISP Affected:</strong> Outlook is showing reduced acceptance (94.5%, ↓1.2%) which may indicate throttling concerns.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Recommended Volume Planning -->
+                            <div class="volume-planning slds-m-bottom_medium">
+                                <h3 class="slds-text-heading_small slds-m-bottom_small">Recommended Volume Distribution</h3>
+                                <div class="planning-card">
+                                    <p class="planning-description">
+                                        To conform to warming guidelines, distribute the excess <strong>5,000 emails</strong> over the next 3 days:
+                                    </p>
+                                    <div class="planning-schedule">
+                                        <div class="schedule-item">
+                                            <div class="schedule-day">Today</div>
+                                            <div class="schedule-volume">60,000 emails</div>
+                                            <div class="schedule-note">Within safe band (60% of target)</div>
+                                        </div>
+                                        <div class="schedule-item">
+                                            <div class="schedule-day">Day 2</div>
+                                            <div class="schedule-volume">+2,000 emails</div>
+                                            <div class="schedule-note">Additional 2,000 from excess</div>
+                                        </div>
+                                        <div class="schedule-item">
+                                            <div class="schedule-day">Day 3</div>
+                                            <div class="schedule-volume">+3,000 emails</div>
+                                            <div class="schedule-note">Remaining 3,000 from excess</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Account Level Recommendation -->
+                            <div class="account-recommendation slds-m-bottom_medium">
+                                <h3 class="slds-text-heading_small slds-m-bottom_small">Account-Level Recommendation</h3>
+                                <div class="nudge-alert-card">
+                                    <div class="nudge-alert-header">
+                                        <span class="slds-icon_container slds-icon-standard-lightning">
+                                            <svg class="slds-icon" aria-hidden="true">
+                                                <use xlink:href="#icon-standard-lightning"></use>
+                                            </svg>
+                                        </span>
+                                        <h3>Agentforce Recommendation</h3>
+                                    </div>
+                                    <div class="nudge-alert-message">
+                                        Reduce total account volume from <strong>65,000 to 60,000 emails</strong> for the next 24 hours to stay within the safe band. 
+                                        Distribute the excess 5,000 emails over the following 2-3 days based on ISP feedback.
+                                    </div>
+                                    <div class="nudge-details">
+                                        <div class="nudge-detail-item">
+                                            <span class="nudge-detail-label">Current Planned:</span>
+                                            <span class="nudge-detail-value">65,000 emails</span>
+                                        </div>
+                                        <div class="nudge-detail-item">
+                                            <span class="nudge-detail-label">Safe Band:</span>
+                                            <span class="nudge-detail-value">40,000 - 60,000 emails</span>
+                                        </div>
+                                        <div class="nudge-detail-item">
+                                            <span class="nudge-detail-label">Recommended:</span>
+                                            <span class="nudge-detail-value">60,000 emails (60% of target)</span>
+                                        </div>
+                                        <div class="nudge-detail-item">
+                                            <span class="nudge-detail-label">Excess Volume:</span>
+                                            <span class="nudge-detail-value">5,000 emails (8.3% over safe band)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Campaign-Level Recommendations -->
+                            <div class="campaign-recommendations slds-m-bottom_medium">
+                                <h3 class="slds-text-heading_small slds-m-bottom_small">Campaign-Level Recommendations</h3>
+                                <p class="section-description">
+                                    The following campaigns have poor health scores that adversely impact deliverability. Recommendations are provided to improve warming progress.
+                                </p>
+                                
+                                <div class="campaign-recommendations-table">
+                                    <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Campaign</th>
+                                                <th>Planned Volume</th>
+                                                <th>Health Score</th>
+                                                <th>Issues Identified</th>
+                                                <th>Recommended Action</th>
+                                                <th>Impact</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="campaign-row-warning">
+                                                <td><strong>Promotional Blast</strong></td>
+                                                <td>25,000</td>
+                                                <td><span class="slds-badge slds-badge_warning">65</span></td>
+                                                <td>
+                                                    <div class="issue-tags">
+                                                        <span class="issue-tag hygiene">Low List Hygiene (2.8% hard bounces)</span>
+                                                        <span class="issue-tag spam">High Spam Complaints (0.8%)</span>
+                                                        <span class="issue-tag disengaged">Disengaged Subscribers (45% inactive)</span>
+                                                    </div>
+                                                </td>
+                                                <td>Reduce to 18,000 (-28%)</td>
+                                                <td>High - Clean list before sending</td>
+                                            </tr>
+                                            <tr class="campaign-row-warning">
+                                                <td><strong>Flash Sale</strong></td>
+                                                <td>20,000</td>
+                                                <td><span class="slds-badge slds-badge_warning">72</span></td>
+                                                <td>
+                                                    <div class="issue-tags">
+                                                        <span class="issue-tag hygiene">List Hygiene Issues (1.5% invalid addresses)</span>
+                                                        <span class="issue-tag disengaged">Disengaged Subscribers (38% inactive)</span>
+                                                    </div>
+                                                </td>
+                                                <td>Reduce to 15,000 (-25%)</td>
+                                                <td>Medium - Remove invalid addresses</td>
+                                            </tr>
+                                            <tr class="campaign-row-success">
+                                                <td><strong>Welcome Series</strong></td>
+                                                <td>12,000</td>
+                                                <td><span class="slds-badge slds-badge_success">88</span></td>
+                                                <td>No issues detected</td>
+                                                <td>Maintain current volume</td>
+                                                <td>Low - Healthy campaign</td>
+                                            </tr>
+                                            <tr class="campaign-row-success">
+                                                <td><strong>Newsletter</strong></td>
+                                                <td>8,000</td>
+                                                <td><span class="slds-badge slds-badge_success">85</span></td>
+                                                <td>No issues detected</td>
+                                                <td>Maintain current volume</td>
+                                                <td>Low - Healthy campaign</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <!-- List Hygiene Alert -->
+                                <div class="list-hygiene-alert slds-m-top_medium">
+                                    <div class="slds-alert slds-alert_error">
+                                        <h4 class="alert-title">List Hygiene Action Required</h4>
+                                        <p class="alert-message">
+                                            <strong>2 campaigns</strong> are impacted by list hygiene issues:
+                                        </p>
+                                        <ul class="hygiene-list">
+                                            <li><strong>Promotional Blast:</strong> 2.8% hard bounce rate indicates <strong>28,000 invalid email addresses</strong> need to be removed from your list.</li>
+                                            <li><strong>Flash Sale:</strong> 1.5% invalid addresses detected - approximately <strong>3,000 addresses</strong> should be cleaned.</li>
+                                        </ul>
+                                        <p class="alert-message">
+                                            <strong>Recommended Action:</strong> Run email validation on these lists before sending to improve deliverability and protect your IP reputation.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Action Buttons -->
+                            <div class="nudge-actions slds-m-top_medium">
+                                <div class="slds-grid slds-gutters">
+                                    <div class="slds-col">
+                                        <button class="slds-button slds-button_brand slds-button_full-width" onclick="applyNudgeRecommendation()">
+                                            <svg class="slds-button__icon slds-button__icon_left" aria-hidden="true">
+                                                <use xlink:href="#icon-standard-lightning"></use>
+                                            </svg>
+                                            Apply Recommendation
+                                        </button>
+                                    </div>
+                                    <div class="slds-col">
+                                        <button class="slds-button slds-button_neutral slds-button_full-width" onclick="showOverrideWarning()">
+                                            Override Recommendation
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Override Warning (Hidden by default) -->
+                            <div class="override-warning slds-m-top_medium" id="overrideWarning" style="display: none;">
+                                <div class="slds-alert slds-alert_error">
+                                    <h4 class="alert-title">⚠️ Override Warning</h4>
+                                    <p class="alert-message">
+                                        You have chosen to override the recommendation. <strong>This action has been logged.</strong>
+                                    </p>
+                                    <p class="alert-message">
+                                        <strong>Warning:</strong> Overriding the recommendation may be inadequate to establish IP warming and domain reputation. 
+                                        Sending volumes above the safe band may result in:
+                                    </p>
+                                    <ul class="override-risks">
+                                        <li>ISP throttling or blocking</li>
+                                        <li>Reduced inbox placement rates</li>
+                                        <li>Delayed warming progress</li>
+                                        <li>Potential reputation damage</li>
+                                    </ul>
+                                    <div class="slds-m-top_small">
+                                        <button class="slds-button slds-button_neutral slds-button_small" onclick="confirmOverride()">Confirm Override</button>
+                                        <button class="slds-button slds-button_brand slds-button_small slds-m-left_small" onclick="cancelOverride()">Cancel & Apply Recommendation</button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Persistent Warning Banner (if override was used) -->
+                            <div class="persistent-warning" id="persistentWarning" style="display: none;">
+                                <div class="slds-alert slds-alert_warning slds-alert_dismissible">
+                                    <span class="slds-assistive-text">Warning</span>
+                                    <h2>
+                                        <span class="slds-icon_container slds-icon-utility-warning">
+                                            <svg class="slds-icon" aria-hidden="true">
+                                                <use xlink:href="#icon-utility-warning"></use>
+                                            </svg>
+                                        </span>
+                                        Recommendation Overridden
+                                    </h2>
+                                    <div class="slds-m-top_x-small">
+                                        You have overridden the volume recommendation. This may impact IP warming progress and deliverability. 
+                                        Monitor ISP feedback closely and consider adjusting volume if acceptance rates decline.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Real-Time Telemetry Calibration -->
+                <div class="step-content" id="step4">
+                    <div class="slds-card slds-m-bottom_medium">
+                        <div class="slds-card__header">
+                            <h2 class="slds-card__header-title">Step 4: Real-Time Telemetry Calibration (The Feedback Loop)</h2>
+                            <span class="slds-badge slds-badge_info">Monitoring</span>
+                        </div>
+                        <div class="slds-card__body slds-card__body_inner">
+                            <div class="slds-text-longform slds-m-bottom_medium">
+                                <p><strong>Action:</strong> System ingests live SMTP and DSN codes as emails depart, providing domain and IP-level insights.</p>
+                            </div>
+                            
+                            <!-- Domain-Level ISP Feedback -->
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">Domain-Level ISP Feedback</h3>
+                            <div class="domain-isp-grid slds-m-bottom_large">
+                                <div class="domain-isp-card">
+                                    <div class="domain-isp-header">
+                                        <span class="domain-isp-name">Gmail</span>
+                                        <span class="slds-badge slds-badge_success">98.2%</span>
+                                    </div>
+                                    <div class="domain-isp-metrics">
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Bounces:</span>
+                                            <span class="isp-metric-value success">1.2%</span>
+                                            <span class="isp-metric-trend up">↓ 0.2%</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Spam Reports:</span>
+                                            <span class="isp-metric-value success">0.3%</span>
+                                            <span class="isp-metric-trend">→ Stable</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Abuse Reports:</span>
+                                            <span class="isp-metric-value success">0.05%</span>
+                                            <span class="isp-metric-trend">→ Stable</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Unsubscribes:</span>
+                                            <span class="isp-metric-value success">0.8%</span>
+                                            <span class="isp-metric-trend up">↓ 0.1%</span>
+                                        </div>
+                                    </div>
+                                    <div class="isp-signal">
+                                        <span class="signal-icon success">✓</span>
+                                        <span class="signal-text">No throttling detected. Volume can increase.</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="domain-isp-card warning">
+                                    <div class="domain-isp-header">
+                                        <span class="domain-isp-name">Outlook</span>
+                                        <span class="slds-badge slds-badge_warning">94.5%</span>
+                                    </div>
+                                    <div class="domain-isp-metrics">
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Bounces:</span>
+                                            <span class="isp-metric-value warning">4.2%</span>
+                                            <span class="isp-metric-trend down">↑ 1.2%</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Spam Reports:</span>
+                                            <span class="isp-metric-value warning">0.6%</span>
+                                            <span class="isp-metric-trend down">↑ 0.2%</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Abuse Reports:</span>
+                                            <span class="isp-metric-value warning">0.12%</span>
+                                            <span class="isp-metric-trend down">↑ 0.05%</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Unsubscribes:</span>
+                                            <span class="isp-metric-value warning">1.2%</span>
+                                            <span class="isp-metric-trend down">↑ 0.3%</span>
+                                        </div>
+                                    </div>
+                                    <div class="isp-signal warning">
+                                        <span class="signal-icon warning">⚠</span>
+                                        <span class="signal-text">Throttling detected. Rate limiting active. Retry requests: 15%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="domain-isp-card">
+                                    <div class="domain-isp-header">
+                                        <span class="domain-isp-name">Yahoo</span>
+                                        <span class="slds-badge slds-badge_success">96.8%</span>
+                                    </div>
+                                    <div class="domain-isp-metrics">
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Bounces:</span>
+                                            <span class="isp-metric-value success">2.1%</span>
+                                            <span class="isp-metric-trend up">↓ 0.3%</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Spam Reports:</span>
+                                            <span class="isp-metric-value success">0.4%</span>
+                                            <span class="isp-metric-trend">→ Stable</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Abuse Reports:</span>
+                                            <span class="isp-metric-value success">0.08%</span>
+                                            <span class="isp-metric-trend">→ Stable</span>
+                                        </div>
+                                        <div class="isp-metric-row">
+                                            <span class="isp-metric-label">Unsubscribes:</span>
+                                            <span class="isp-metric-value success">0.9%</span>
+                                            <span class="isp-metric-trend up">↓ 0.1%</span>
+                                        </div>
+                                    </div>
+                                    <div class="isp-signal">
+                                        <span class="signal-icon success">✓</span>
+                                        <span class="signal-text">No throttling. Retry requests: 2% (normal)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- IP-Level Performance -->
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">IP-Level Performance</h3>
+                            
+                            <!-- Dedicated IPs -->
+                            <div class="ip-section slds-m-bottom_large">
+                                <h4 class="ip-section-title">Dedicated IPs</h4>
+                                <div class="ip-cards-grid">
+                                    <div class="ip-card">
+                                        <div class="ip-card-header">
+                                            <div class="ip-address">192.168.1.101</div>
+                                            <span class="slds-badge slds-badge_success">Healthy</span>
+                                        </div>
+                                        <div class="ip-card-body">
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Domain:</span>
+                                                <span class="ip-metric-value">yourdomain.com</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Acceptance Rate:</span>
+                                                <span class="ip-metric-value">96.5%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Bounce Rate:</span>
+                                                <span class="ip-metric-value">2.8%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Spam Complaints:</span>
+                                                <span class="ip-metric-value">0.4%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Volume (Last 24h):</span>
+                                                <span class="ip-metric-value">22,000 emails</span>
+                                            </div>
+                                            <div class="ip-signals">
+                                                <div class="ip-signal-item">
+                                                    <span class="signal-label">Throttling:</span>
+                                                    <span class="signal-status success">None</span>
+                                                </div>
+                                                <div class="ip-signal-item">
+                                                    <span class="signal-label">Retry Requests:</span>
+                                                    <span class="signal-status success">3% (normal)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="ip-card">
+                                        <div class="ip-card-header">
+                                            <div class="ip-address">192.168.1.102</div>
+                                            <span class="slds-badge slds-badge_success">Healthy</span>
+                                        </div>
+                                        <div class="ip-card-body">
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Domain:</span>
+                                                <span class="ip-metric-value">yourdomain.com</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Acceptance Rate:</span>
+                                                <span class="ip-metric-value">95.8%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Bounce Rate:</span>
+                                                <span class="ip-metric-value">3.1%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Spam Complaints:</span>
+                                                <span class="ip-metric-value">0.5%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Volume (Last 24h):</span>
+                                                <span class="ip-metric-value">21,500 emails</span>
+                                            </div>
+                                            <div class="ip-signals">
+                                                <div class="ip-signal-item">
+                                                    <span class="signal-label">Throttling:</span>
+                                                    <span class="signal-status success">None</span>
+                                                </div>
+                                                <div class="ip-signal-item">
+                                                    <span class="signal-label">Retry Requests:</span>
+                                                    <span class="signal-status success">4% (normal)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="ip-card warning">
+                                        <div class="ip-card-header">
+                                            <div class="ip-address">192.168.1.103</div>
+                                            <span class="slds-badge slds-badge_warning">At Risk</span>
+                                        </div>
+                                        <div class="ip-card-body">
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Domain:</span>
+                                                <span class="ip-metric-value">yourdomain.com</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Acceptance Rate:</span>
+                                                <span class="ip-metric-value">94.2%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Bounce Rate:</span>
+                                                <span class="ip-metric-value">4.5%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Spam Complaints:</span>
+                                                <span class="ip-metric-value">0.7%</span>
+                                            </div>
+                                            <div class="ip-metric">
+                                                <span class="ip-metric-label">Volume (Last 24h):</span>
+                                                <span class="ip-metric-value">21,500 emails</span>
+                                            </div>
+                                            <div class="ip-signals">
+                                                <div class="ip-signal-item">
+                                                    <span class="signal-label">Throttling:</span>
+                                                    <span class="signal-status warning">Outlook: Active</span>
+                                                </div>
+                                                <div class="ip-signal-item">
+                                                    <span class="signal-label">Retry Requests:</span>
+                                                    <span class="signal-status warning">18% (elevated)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Shared IPs -->
+                            <div class="ip-section slds-m-bottom_large">
+                                <h4 class="ip-section-title">Shared IP Pool Performance</h4>
+                                <div class="shared-ip-card">
+                                    <div class="shared-ip-header">
+                                        <div class="shared-ip-address">Shared Pool: 10.0.0.0/24 (256 IPs)</div>
+                                        <span class="slds-badge slds-badge_success">Overall Healthy</span>
+                                    </div>
+                                    <div class="shared-ip-summary">
+                                        <div class="shared-metric">
+                                            <span class="shared-metric-label">Pool Acceptance Rate:</span>
+                                            <span class="shared-metric-value">95.2%</span>
+                                        </div>
+                                        <div class="shared-metric">
+                                            <span class="shared-metric-label">Total Customers:</span>
+                                            <span class="shared-metric-value">12 customers</span>
+                                        </div>
+                                        <div class="shared-metric">
+                                            <span class="shared-metric-label">Your Performance:</span>
+                                            <span class="shared-metric-value">96.1% acceptance</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="shared-customers-table">
+                                        <h5 class="customers-table-title">Customer Performance on Shared Pool</h5>
+                                        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                                            <thead>
+                                                <tr>
+                                                    <th>Customer</th>
+                                                    <th>Domain</th>
+                                                    <th>Acceptance Rate</th>
+                                                    <th>Bounce Rate</th>
+                                                    <th>Spam Complaints</th>
+                                                    <th>Status</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr class="customer-row-current">
+                                                    <td><strong>Your Account</strong></td>
+                                                    <td>yourdomain.com</td>
+                                                    <td>96.1%</td>
+                                                    <td>2.5%</td>
+                                                    <td>0.4%</td>
+                                                    <td><span class="slds-badge slds-badge_success">Healthy</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Customer A</td>
+                                                    <td>example1.com</td>
+                                                    <td>97.2%</td>
+                                                    <td>1.8%</td>
+                                                    <td>0.2%</td>
+                                                    <td><span class="slds-badge slds-badge_success">Healthy</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Customer B</td>
+                                                    <td>example2.com</td>
+                                                    <td>94.8%</td>
+                                                    <td>3.2%</td>
+                                                    <td>0.5%</td>
+                                                    <td><span class="slds-badge slds-badge_success">Healthy</span></td>
+                                                </tr>
+                                                <tr class="customer-row-warning">
+                                                    <td>Customer C</td>
+                                                    <td>example3.com</td>
+                                                    <td>91.5%</td>
+                                                    <td>5.8%</td>
+                                                    <td>1.2%</td>
+                                                    <td><span class="slds-badge slds-badge_warning">At Risk</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Customer D</td>
+                                                    <td>example4.com</td>
+                                                    <td>96.5%</td>
+                                                    <td>2.1%</td>
+                                                    <td>0.3%</td>
+                                                    <td><span class="slds-badge slds-badge_success">Healthy</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        <div class="shared-pool-note slds-m-top_small">
+                                            <p class="story-content">
+                                                <strong>Note:</strong> Customer C's poor performance (5.8% bounce rate, 1.2% spam complaints) is impacting the shared pool reputation. 
+                                                Monitor closely as this may affect all customers on this IP range if not addressed.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Recent Campaign Performance -->
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">Recently Triggered Campaigns</h3>
+                            <div class="campaign-telemetry slds-m-bottom_large">
+                                <div class="campaign-telemetry-grid">
+                                    <div class="campaign-telemetry-card">
+                                        <div class="campaign-telemetry-header">
+                                            <div class="campaign-name">Promotional Blast</div>
+                                            <span class="slds-badge slds-badge_warning">Monitoring</span>
+                                        </div>
+                                        <div class="campaign-telemetry-body">
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Sent (Last 2h):</span>
+                                                <span class="campaign-metric-value">8,500</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Acceptance Rate:</span>
+                                                <span class="campaign-metric-value">92.3%</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Bounce Rate:</span>
+                                                <span class="campaign-metric-value warning">5.2%</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Spam Reports:</span>
+                                                <span class="campaign-metric-value warning">0.8%</span>
+                                            </div>
+                                            <div class="campaign-isp-feedback">
+                                                <div class="isp-feedback-item-small">
+                                                    <span class="isp-name-small">Outlook:</span>
+                                                    <span class="isp-status-small warning">Throttling (15% retries)</span>
+                                                </div>
+                                                <div class="isp-feedback-item-small">
+                                                    <span class="isp-name-small">Gmail:</span>
+                                                    <span class="isp-status-small success">Normal (2% retries)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="campaign-telemetry-card">
+                                        <div class="campaign-telemetry-header">
+                                            <div class="campaign-name">Welcome Series</div>
+                                            <span class="slds-badge slds-badge_success">Healthy</span>
+                                        </div>
+                                        <div class="campaign-telemetry-body">
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Sent (Last 2h):</span>
+                                                <span class="campaign-metric-value">3,200</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Acceptance Rate:</span>
+                                                <span class="campaign-metric-value">97.8%</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Bounce Rate:</span>
+                                                <span class="campaign-metric-value success">1.5%</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Spam Reports:</span>
+                                                <span class="campaign-metric-value success">0.2%</span>
+                                            </div>
+                                            <div class="campaign-isp-feedback">
+                                                <div class="isp-feedback-item-small">
+                                                    <span class="isp-name-small">All ISPs:</span>
+                                                    <span class="isp-status-small success">Normal (1-3% retries)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="campaign-telemetry-card">
+                                        <div class="campaign-telemetry-header">
+                                            <div class="campaign-name">Flash Sale</div>
+                                            <span class="slds-badge slds-badge_warning">Monitoring</span>
+                                        </div>
+                                        <div class="campaign-telemetry-body">
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Sent (Last 2h):</span>
+                                                <span class="campaign-metric-value">6,800</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Acceptance Rate:</span>
+                                                <span class="campaign-metric-value">94.1%</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Bounce Rate:</span>
+                                                <span class="campaign-metric-value warning">3.8%</span>
+                                            </div>
+                                            <div class="campaign-metric">
+                                                <span class="campaign-metric-label">Spam Reports:</span>
+                                                <span class="campaign-metric-value warning">0.6%</span>
+                                            </div>
+                                            <div class="campaign-isp-feedback">
+                                                <div class="isp-feedback-item-small">
+                                                    <span class="isp-name-small">Yahoo:</span>
+                                                    <span class="isp-status-small warning">Elevated retries (8%)</span>
+                                                </div>
+                                                <div class="isp-feedback-item-small">
+                                                    <span class="isp-name-small">Gmail:</span>
+                                                    <span class="isp-status-small success">Normal (2% retries)</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Real-Time Telemetry Feed -->
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">Live ISP Feedback Stream</h3>
+                            <div class="telemetry-feed" id="telemetryFeed">
+                                <div class="telemetry-item">
+                                    <div class="telemetry-time">2 min ago</div>
+                                    <div class="telemetry-content">
+                                        <span class="telemetry-icon success">✓</span>
+                                        <span><strong>Gmail (192.168.1.101):</strong> Acceptance improved to 98.2% (+0.3%). No throttling. Retry rate: 2% (normal).</span>
+                                    </div>
+                                </div>
+                                <div class="telemetry-item">
+                                    <div class="telemetry-time">5 min ago</div>
+                                    <div class="telemetry-content">
+                                        <span class="telemetry-icon warning">⚠</span>
+                                        <span><strong>Outlook (192.168.1.103):</strong> Throttling detected. Soft bounce rate increased 1.2%. Retry requests: 18% (elevated). Volume reduced by 15%.</span>
+                                    </div>
+                                </div>
+                                <div class="telemetry-item">
+                                    <div class="telemetry-time">8 min ago</div>
+                                    <div class="telemetry-content">
+                                        <span class="telemetry-icon warning">⚠</span>
+                                        <span><strong>Shared Pool (Customer C):</strong> High bounce rate (5.8%) and spam complaints (1.2%) detected. May impact pool reputation.</span>
+                                    </div>
+                                </div>
+                                <div class="telemetry-item">
+                                    <div class="telemetry-time">12 min ago</div>
+                                    <div class="telemetry-content">
+                                        <span class="telemetry-icon success">✓</span>
+                                        <span><strong>Yahoo (192.168.1.102):</strong> Acceptance improved to 96.8% (+0.5%). No throttling. Retry rate: 3% (normal).</span>
+                                    </div>
+                                </div>
+                                <div class="telemetry-item">
+                                    <div class="telemetry-time">15 min ago</div>
+                                    <div class="telemetry-content">
+                                        <span class="telemetry-icon warning">⚠</span>
+                                        <span><strong>Promotional Blast Campaign:</strong> Outlook throttling detected. Retry requests increased to 15%. Campaign volume adjusted.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="slds-m-top_medium slds-p-around_small" style="background-color: var(--slds-color-info-light); border-radius: 4px;">
+                                <strong>Outcome:</strong> Dynamic warming plan - slows down if friction detected, accelerates if server acceptance is high. System continuously monitors domain, IP, and campaign-level signals to optimize volume distribution.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5: Agentic Intervention -->
+                <div class="step-content" id="step5">
+                    <div class="agentic-intervention-container">
+                        <!-- Left Side: Action History & Timeline -->
+                        <div class="action-history-panel">
+                            <div class="slds-card">
+                                <div class="slds-card__header">
+                                    <h2 class="slds-card__header-title">Action History & Score Impact</h2>
+                                </div>
+                                <div class="slds-card__body slds-card__body_inner">
+                                    <div class="action-timeline" id="actionTimeline">
+                                        <!-- Timeline items will be populated by JavaScript -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Side: Conversational Dialog -->
+                        <div class="agent-dialog-panel">
+                            <div class="slds-card">
+                                <div class="slds-card__header">
+                                    <div class="agent-header">
+                                        <div class="agent-avatar">
+                                            <svg class="slds-icon slds-icon_small" aria-hidden="true">
+                                                <use xlink:href="#icon-standard-bot"></use>
+                                            </svg>
+                                        </div>
+                                        <div class="agent-info">
+                                            <h2 class="slds-card__header-title">Agentic Intervention Assistant</h2>
+                                            <span class="agent-status">Active • Monitoring IP & Domain Warming</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slds-card__body slds-card__body_inner">
+                                    <div class="dialog-container" id="agentDialog">
+                                        <!-- Dialog messages will be populated by JavaScript -->
+                                    </div>
+                                    
+                                    <!-- Recommendations Section -->
+                                    <div class="recommendations-section" id="recommendationsSection">
+                                        <h3 class="recommendations-title">Recommended Actions</h3>
+                                        <div class="recommendations-list" id="recommendationsList">
+                                            <!-- Recommendations will be populated by JavaScript -->
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Human Input Area -->
+                                    <div class="human-input-area">
+                                        <div class="slds-form-element">
+                                            <label class="slds-form-element__label" for="humanResponse">Your Response</label>
+                                            <div class="slds-form-element__control">
+                                                <textarea id="humanResponse" class="slds-textarea" rows="3" placeholder="Type your response or select an action to execute..."></textarea>
+                                            </div>
+                                        </div>
+                                        <div class="input-actions">
+                                            <button class="slds-button slds-button_brand" onclick="sendHumanResponse()">
+                                                Send
+                                            </button>
+                                            <button class="slds-button slds-button_neutral" onclick="requestMoreRecommendations()">
+                                                Request More Recommendations
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Recursive Guardrails -->
+                <div class="step-content" id="step6">
+                    <div class="slds-card slds-m-bottom_medium">
+                        <div class="slds-card__header">
+                            <h2 class="slds-card__header-title">Step 6: Recursive Guardrails (Continuous Protection)</h2>
+                            <span class="slds-badge">Future State</span>
+                        </div>
+                        <div class="slds-card__body slds-card__body_inner">
+                            <div class="slds-text-longform slds-m-bottom_medium">
+                                <p><strong>Action:</strong> Six months post-migration, customer volume drops for 45 days, followed by a sudden "Black Friday" attempt.</p>
+                            </div>
+                            
+                            <!-- Dormancy Detection -->
+                            <div class="guardrails-card">
+                                <div class="guardrails-header">
+                                    <h3>Dormancy Detection & Re-Warming</h3>
+                                </div>
+                                <div class="guardrails-timeline">
+                                    <div class="guardrails-timeline-item">
+                                        <div class="timeline-marker"></div>
+                                        <div class="timeline-content">
+                                            <div class="timeline-date">Month 6</div>
+                                            <div class="timeline-event">Volume drops to 20% of normal</div>
+                                        </div>
+                                    </div>
+                                    <div class="guardrails-timeline-item">
+                                        <div class="timeline-marker"></div>
+                                        <div class="timeline-content">
+                                            <div class="timeline-date">Day 45</div>
+                                            <div class="timeline-event">Dormancy threshold exceeded</div>
+                                        </div>
+                                    </div>
+                                    <div class="guardrails-timeline-item active">
+                                        <div class="timeline-marker active"></div>
+                                        <div class="timeline-content">
+                                            <div class="timeline-date">Black Friday</div>
+                                            <div class="timeline-event">System re-triggers Step 1: Infrastructure-Identity Binding. Volume reduced to 20% of normal, requiring re-warming protocol.</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="guardrails-action">
+                                    <div class="slds-alert slds-alert_info">
+                                        <strong>System Action:</strong> Warming loop automatically re-initialized to protect established reputation from being flagged as a "Spam Spike."
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="slds-m-top_medium slds-p-around_small" style="background-color: var(--slds-color-success-light); border-radius: 4px;">
+                                <strong>Outcome:</strong> Lanes are safely "re-warmed," protecting the customer's established reputation.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Status & Quick Actions -->
+            <div class="slds-col slds-size_1-of-3">
+                <!-- Goal Configuration Form (Step 2) -->
+                <div class="goal-config-form slds-card slds-card_narrow slds-m-bottom_medium" id="goalConfigForm" style="display: none;">
+                    <div class="slds-card__header">
+                        <h3 class="slds-card__header-title">Configure Warming Goals</h3>
+                    </div>
+                    <div class="slds-card__body slds-card__body_inner">
+                        <div class="slds-text-longform slds-m-bottom_medium">
+                            <p class="form-description">Define your strategic volume targets and preferences to generate a personalized warming roadmap.</p>
+                        </div>
+                        
+                        <form class="goal-form" onsubmit="saveGoalConfiguration(event)">
+                            <!-- Total Sends Goal -->
+                            <div class="slds-form-element slds-m-bottom_medium">
+                                <label class="slds-form-element__label" for="totalSendsGoal">
+                                    <span class="slds-required">*</span> Total Sends Goal
+                                </label>
+                                <div class="slds-form-element__control">
+                                    <input type="number" id="totalSendsGoal" class="slds-input" value="1000000" min="10000" step="10000" required>
+                                    <div class="slds-form-element__help">Target total emails to send over the warming period</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Send Purpose -->
+                            <div class="slds-form-element slds-m-bottom_medium">
+                                <label class="slds-form-element__label" for="sendPurpose">
+                                    <span class="slds-required">*</span> Send Purpose
+                                </label>
+                                <div class="slds-form-element__control">
+                                    <select id="sendPurpose" class="slds-select" required>
+                                        <option value="">Select Purpose</option>
+                                        <option value="promotional" selected>Promotional</option>
+                                        <option value="transactional">Transactional</option>
+                                        <option value="mixed">Mixed (Promotional + Transactional)</option>
+                                    </select>
+                                    <div class="slds-form-element__help">Type of emails you'll be sending</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Volume Target (90 days) -->
+                            <div class="slds-form-element slds-m-bottom_medium">
+                                <label class="slds-form-element__label" for="volumeTarget">
+                                    <span class="slds-required">*</span> Volume Target (Next 90 Days)
+                                </label>
+                                <div class="slds-form-element__control">
+                                    <input type="number" id="volumeTarget" class="slds-input" value="3000000" min="100000" step="100000" required>
+                                    <div class="slds-form-element__help">Total peak volume expected over the next 90 days</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Spike Profile -->
+                            <div class="slds-form-element slds-m-bottom_medium">
+                                <label class="slds-form-element__label" for="spikeProfile">
+                                    Spike Profile
+                                </label>
+                                <div class="slds-form-element__control">
+                                    <textarea id="spikeProfile" class="slds-textarea" rows="3" placeholder="e.g., Product Launch: Day 20, Black Friday: Day 45, Holiday Sale: Day 60"></textarea>
+                                    <div class="slds-form-element__help">Dates of expected high-volume events (e.g., product launches, sales events)</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Notification Buckets -->
+                            <div class="slds-form-element slds-m-bottom_medium">
+                                <label class="slds-form-element__label">Notification Buckets</label>
+                                <div class="slds-form-element__control">
+                                    <div class="slds-checkbox_button-group" role="group">
+                                        <span class="slds-checkbox_button">
+                                            <input type="checkbox" id="notifyBounces" value="bounces" checked>
+                                            <label class="slds-checkbox_button__label" for="notifyBounces">
+                                                <span class="slds-checkbox_faux"></span>
+                                                <span class="slds-form-element__label">Bounces</span>
+                                            </label>
+                                        </span>
+                                        <span class="slds-checkbox_button">
+                                            <input type="checkbox" id="notifyThrottles" value="throttles" checked>
+                                            <label class="slds-checkbox_button__label" for="notifyThrottles">
+                                                <span class="slds-checkbox_faux"></span>
+                                                <span class="slds-form-element__label">Throttles</span>
+                                            </label>
+                                        </span>
+                                        <span class="slds-checkbox_button">
+                                            <input type="checkbox" id="notifyCriticalBlocks" value="critical-blocks" checked>
+                                            <label class="slds-checkbox_button__label" for="notifyCriticalBlocks">
+                                                <span class="slds-checkbox_faux"></span>
+                                                <span class="slds-form-element__label">Critical Blocks</span>
+                                            </label>
+                                        </span>
+                                    </div>
+                                    <div class="slds-form-element__help">Select which metric buckets you want to be proactively nudged about</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Customer Intent Summary -->
+                            <div class="customer-intent-summary slds-m-top_medium">
+                                <h4 class="intent-summary-title">Customer Intent Summary</h4>
+                                <div class="intent-summary-content" id="intentSummary">
+                                    <p class="intent-text">
+                                        You are planning to send <strong>1,000,000 emails</strong> over the warming period with a <strong>Mixed</strong> send purpose (Promotional + Transactional). 
+                                        Your peak volume target over the next 90 days is <strong>3,000,000 emails</strong>. 
+                                        You will receive proactive nudges for <strong>Bounces, Throttles, and Critical Blocks</strong>.
+                                    </p>
+                                    <p class="intent-text">
+                                        Based on your intent, the system will calculate a personalized warming roadmap that balances your need for speed with ISP trust physics, 
+                                        ensuring safe reputation building while meeting your volume targets.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Form Actions -->
+                            <div class="form-actions slds-m-top_medium">
+                                <button type="submit" class="slds-button slds-button_brand slds-button_full-width">
+                                    Save Configuration
+                                </button>
+                                <button type="button" class="slds-button slds-button_neutral slds-button_full-width slds-m-top_x-small" onclick="resetGoalForm()">
+                                    Reset
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Current Status -->
+                <div class="slds-card slds-card_narrow slds-m-bottom_medium">
+                    <div class="slds-card__header">
+                        <h3 class="slds-card__header-title">Current Status</h3>
+                    </div>
+                    <div class="slds-card__body slds-card__body_inner">
+                            <div class="status-summary">
+                            <div class="status-item">
+                                <div class="status-label">Warming Phase</div>
+                                <div class="status-value">Guided Success</div>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">Progress</div>
+                                <div class="status-value">43% complete</div>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">Overall Acceptance</div>
+                                <div class="status-value">96.2%</div>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">Volume vs Target</div>
+                                <div class="status-value">43% of target</div>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">Ramp-Up Rate</div>
+                                <div class="status-value">+3.5% daily</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="slds-card slds-card_narrow slds-m-bottom_medium">
+                    <div class="slds-card__header">
+                        <h3 class="slds-card__header-title">Quick Actions</h3>
+                    </div>
+                    <div class="slds-card__body slds-card__body_inner">
+                        <div class="slds-list_vertical">
+                            <div class="slds-list__item">
+                                <button class="slds-button slds-button_neutral slds-button_full-width">
+                                    <svg class="slds-button__icon slds-button__icon_left" aria-hidden="true">
+                                        <use xlink:href="#icon-standard-settings"></use>
+                                    </svg>
+                                    Edit Warming Goals
+                                </button>
+                            </div>
+                            <div class="slds-list__item">
+                                <button class="slds-button slds-button_neutral slds-button_full-width">
+                                    <svg class="slds-button__icon slds-button__icon_left" aria-hidden="true">
+                                        <use xlink:href="#icon-standard-report"></use>
+                                    </svg>
+                                    View Detailed Reports
+                                </button>
+                            </div>
+                            <div class="slds-list__item">
+                                <button class="slds-button slds-button_neutral slds-button_full-width">
+                                    <svg class="slds-button__icon slds-button__icon_left" aria-hidden="true">
+                                        <use xlink:href="#icon-standard-help"></use>
+                                    </svg>
+                                    Get Help
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SVG Icons -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="icon-standard-account" viewBox="0 0 48 48">
+            <path d="M24 24c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8zm0 4c5.3 0 16 2.7 16 8v4H8v-4c0-5.3 10.7-8 16-8z"/>
+        </symbol>
+        <symbol id="icon-standard-lightning" viewBox="0 0 48 48">
+            <path d="M28 4L18 24h8l-2 20 10-20h-8l2-20z"/>
+        </symbol>
+        <symbol id="icon-standard-settings" viewBox="0 0 48 48">
+            <path d="M24 16c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm0 12c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4zm0-20c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 28c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+        </symbol>
+        <symbol id="icon-standard-report" viewBox="0 0 48 48">
+            <path d="M10 8h28c2.2 0 4 1.8 4 4v24c0 2.2-1.8 4-4 4H10c-2.2 0-4-1.8-4-4V12c0-2.2 1.8-4 4-4zm0 4v24h28V12H10zm4 4h20v2H14v-2zm0 4h20v2H14v-2zm0 4h12v2H14v-2z"/>
+        </symbol>
+        <symbol id="icon-standard-help" viewBox="0 0 48 48">
+            <path d="M24 4C12.95 4 4 12.95 4 24s8.95 20 20 20 20-8.95 20-20S35.05 4 24 4zm0 36c-8.82 0-16-7.18-16-16S15.18 8 24 8s16 7.18 16 16-7.18 16-16 16zm-1-22h2v2h-2v-2zm0 4h2v10h-2V22z"/>
+        </symbol>
+        <symbol id="icon-utility-warning" viewBox="0 0 48 48">
+            <path d="M24 4L4 44h40L24 4zm0 8l16 28H8L24 12zm-2 16v-4h4v4h-4zm0 8v-4h4v4h-4z"/>
+        </symbol>
+        <!-- Salesforce Lightning Bot Icon -->
+        <symbol id="icon-standard-bot" viewBox="0 0 48 48">
+            <path d="M24 8c-4.4 0-8 3.6-8 8v4h16v-4c0-4.4-3.6-8-8-8zm-6 8c0-3.3 2.7-6 6-6s6 2.7 6 6v2h-12v-2zm-2 6h16c2.2 0 4 1.8 4 4v12c0 2.2-1.8 4-4 4H16c-2.2 0-4-1.8-4-4V26c0-2.2 1.8-4 4-4zm0 4v12h16V26H16zm4-2h8v2h-8v-2zm0 4h8v2h-8v-2zm-2-8h2v2h-2v-2zm10 0h2v2h-2v-2z"/>
+        </symbol>
+        <!-- Salesforce Lightning User Icon -->
+        <symbol id="icon-standard-user" viewBox="0 0 48 48">
+            <path d="M24 20c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8zm0-12c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm0 16c-5.3 0-16 2.7-16 8v4h32v-4c0-5.3-10.7-8-16-8zm0 4c4.2 0 12 2.1 12 4v2H12v-2c0-1.9 7.8-4 12-4z"/>
+        </symbol>
+    </svg>
+
+    <script src="ip-warming-script.js"></script>
+</body>
+</html>
